@@ -12,7 +12,7 @@ This wiki is for planning things like social activities, BOFs, ad-hoc hackathons
 
 BOF stands for Birds of a Feather. These are informal get-togethers planned by attendees and can be on any topic, technical or not. Just add a new page and describe your BOF. Make sure to say when and where you're meeting! And don't forget to email admin@perlconference.us if you want to be on the official schedule!
 
-* [[Rock Climbing BOF]] - in a climbing gym
+* [[Rock Climbing BOF]] - let's go to a climbing gym!
 
 ## Pre-Conference Activities
 
