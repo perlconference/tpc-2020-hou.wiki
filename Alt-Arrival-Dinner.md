@@ -1,6 +1,6 @@
 A vegan-friendly dineout for a small to mid-sized group on Tuesday evening, June 23.
 
-Restaurant suggestions here (note that there does not appear to be a lot of vegan-friendly options that are in walking distance):
+Restaurant suggestions here (note that there does not appear to be many vegan-friendly options in walking distance):
 
 * [Thai Orchid](https://www.thaiorchidhouston.com/menu.aspx) - 3.5 miles
 * [Alwadi Mediterranean](http://www.alwadicuisine.com/) - 4.5 miles
