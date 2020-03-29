@@ -45,10 +45,3 @@ BOF stands for Birds of a Feather. These are informal get-togethers planned by a
 * [[Special Requests|special-requests]]
 
 
-## Travel
-
-* [[Airport Parking and Ground Transportation]]
-* [[Conference Venue and Parking Near Conference Center|Conference-Venue-and-Parking-Near-Conference-Center]]
-* [[Weather]]
-* [[Transportation Alerts|Transportation-Alerts]]
-* [[Pittsburgh maps|PIT-maps]]
