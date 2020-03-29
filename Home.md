@@ -2,6 +2,8 @@
 
 **Due to vigilance around COVID-19, organizers of the TPCiH and board members of The Perl Foundation have agreed that it is in the best interest of the community to cancel The Perl and Raku Conference in Houston, scheduled for June, 2020. We will see you in Houston in June of 2021!**
 
+We are planning an online conference in June. See https://perlconference.us/tpc-2020-cloud/
+
 ----
 
 This wiki is for planning things like social activities, BOFs, ad-hoc hackathons, and anything else that isn't an official part of the conference.
